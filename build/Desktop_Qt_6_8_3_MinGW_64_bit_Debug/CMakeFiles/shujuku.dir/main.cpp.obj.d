@@ -436,4 +436,5 @@ CMakeFiles/shujuku.dir/main.cpp.obj: D:\a\shujuku\main.cpp \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QMessageBox \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qdialog.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qdialogbuttonbox.h
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
+ D:\a\shujuku\welcomewidget.h

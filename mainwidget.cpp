@@ -24,7 +24,7 @@ MainWidget::MainWidget(QWidget *parent)
     hbox->addWidget(m_btnPatient);
 
     //底部放置开发者信息
-    QLabel* devInfo = new QLabel("开发者：XXX 学号：XXXXXXX");
+    QLabel* devInfo = new QLabel("开发者：余树锵 学号：2024414290137");
     devInfo->setAlignment(Qt::AlignRight);
 
     v->addWidget(title);

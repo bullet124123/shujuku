@@ -4,6 +4,7 @@
 #include "mainwidget.h"
 #include "patientwidget.h"
 #include "dbhelper.h"
+#include "welcomewidget.h"
 
 int main(int argc, char *argv[])
 {
@@ -37,3 +38,4 @@ int main(int argc, char *argv[])
 
     return a.exec();
 }
+

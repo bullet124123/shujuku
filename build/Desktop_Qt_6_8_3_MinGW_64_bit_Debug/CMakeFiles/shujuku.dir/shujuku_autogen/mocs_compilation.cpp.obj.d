@@ -437,4 +437,6 @@ CMakeFiles/shujuku.dir/shujuku_autogen/mocs_compilation.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtSql/qsqltablemodel.h \
  D:/a/6.8.3/mingw_64/include/QtSql/qsqldatabase.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qmetaobject.h \
- D:/a/6.8.3/mingw_64/include/QtSql/qsqlquerymodel.h
+ D:/a/6.8.3/mingw_64/include/QtSql/qsqlquerymodel.h \
+ D:\a\shujuku\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug\shujuku_autogen\EWIEGA46WW/moc_welcomewidget.cpp \
+ D:/a/shujuku/welcomewidget.h

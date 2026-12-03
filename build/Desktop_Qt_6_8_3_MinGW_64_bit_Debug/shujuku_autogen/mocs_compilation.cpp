@@ -4,3 +4,4 @@
 #include "EWIEGA46WW/moc_mainwindow.cpp"
 #include "EWIEGA46WW/moc_pateditdialog.cpp"
 #include "EWIEGA46WW/moc_patientwidget.cpp"
+#include "EWIEGA46WW/moc_welcomewidget.cpp"

@@ -640,5 +640,7 @@ shujuku_autogen/timestamp: \
 	D:/a/shujuku/pateditdialog.h \
 	D:/a/shujuku/patientwidget.cpp \
 	D:/a/shujuku/patientwidget.h \
+	D:/a/shujuku/welcomewidget.cpp \
+	D:/a/shujuku/welcomewidget.h \
 	D:/a/shujuku/mainwindow.ui \
 	D:/a/Tools/CMake_64/bin/cmake.exe
