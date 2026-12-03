@@ -15,6 +15,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/shujuku.dir/patientwidget.cpp.obj.d"
   "CMakeFiles/shujuku.dir/shujuku_autogen/mocs_compilation.cpp.obj"
   "CMakeFiles/shujuku.dir/shujuku_autogen/mocs_compilation.cpp.obj.d"
+  "CMakeFiles/shujuku.dir/welcomewidget.cpp.obj"
+  "CMakeFiles/shujuku.dir/welcomewidget.cpp.obj.d"
   "CMakeFiles/shujuku_autogen.dir/AutogenUsed.txt"
   "CMakeFiles/shujuku_autogen.dir/ParseCache.txt"
   "shujuku_autogen"

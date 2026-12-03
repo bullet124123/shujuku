@@ -34,6 +34,8 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         pateditdialog.cpp
         patientwidget.h
         patientwidget.cpp
+        welcomewidget.h
+        welcomewidget.cpp
     )
 # Define target properties for Android with Qt 6 as:
 #    set_property(TARGET shujuku APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR

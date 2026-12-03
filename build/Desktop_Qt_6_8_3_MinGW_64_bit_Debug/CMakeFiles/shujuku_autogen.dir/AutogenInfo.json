@@ -375,6 +375,12 @@
 			"MU",
 			"EWIEGA46WW/moc_patientwidget.cpp",
 			null
+		],
+		[
+			"D:/a/shujuku/welcomewidget.h",
+			"MU",
+			"EWIEGA46WW/moc_welcomewidget.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -457,7 +463,8 @@
 		[ "D:/a/shujuku/mainwidget.cpp", "MU", null ],
 		[ "D:/a/shujuku/mainwindow.cpp", "MU", null ],
 		[ "D:/a/shujuku/pateditdialog.cpp", "MU", null ],
-		[ "D:/a/shujuku/patientwidget.cpp", "MU", null ]
+		[ "D:/a/shujuku/patientwidget.cpp", "MU", null ],
+		[ "D:/a/shujuku/welcomewidget.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

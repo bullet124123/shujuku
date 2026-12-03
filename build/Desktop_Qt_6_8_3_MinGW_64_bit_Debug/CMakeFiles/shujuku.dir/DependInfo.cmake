@@ -17,6 +17,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/a/shujuku/pateditdialog.cpp" "CMakeFiles/shujuku.dir/pateditdialog.cpp.obj" "gcc" "CMakeFiles/shujuku.dir/pateditdialog.cpp.obj.d"
   "D:/a/shujuku/patientwidget.cpp" "CMakeFiles/shujuku.dir/patientwidget.cpp.obj" "gcc" "CMakeFiles/shujuku.dir/patientwidget.cpp.obj.d"
   "D:/a/shujuku/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/shujuku_autogen/mocs_compilation.cpp" "CMakeFiles/shujuku.dir/shujuku_autogen/mocs_compilation.cpp.obj" "gcc" "CMakeFiles/shujuku.dir/shujuku_autogen/mocs_compilation.cpp.obj.d"
+  "D:/a/shujuku/welcomewidget.cpp" "CMakeFiles/shujuku.dir/welcomewidget.cpp.obj" "gcc" "CMakeFiles/shujuku.dir/welcomewidget.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

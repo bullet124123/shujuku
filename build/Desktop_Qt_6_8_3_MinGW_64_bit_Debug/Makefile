@@ -391,6 +391,30 @@ shujuku_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\shujuku.dir\build.make CMakeFiles/shujuku.dir/shujuku_autogen/mocs_compilation.cpp.s
 .PHONY : shujuku_autogen/mocs_compilation.cpp.s
 
+welcomewidget.obj: welcomewidget.cpp.obj
+.PHONY : welcomewidget.obj
+
+# target to build an object file
+welcomewidget.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\shujuku.dir\build.make CMakeFiles/shujuku.dir/welcomewidget.cpp.obj
+.PHONY : welcomewidget.cpp.obj
+
+welcomewidget.i: welcomewidget.cpp.i
+.PHONY : welcomewidget.i
+
+# target to preprocess a source file
+welcomewidget.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\shujuku.dir\build.make CMakeFiles/shujuku.dir/welcomewidget.cpp.i
+.PHONY : welcomewidget.cpp.i
+
+welcomewidget.s: welcomewidget.cpp.s
+.PHONY : welcomewidget.s
+
+# target to generate assembly for a file
+welcomewidget.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\shujuku.dir\build.make CMakeFiles/shujuku.dir/welcomewidget.cpp.s
+.PHONY : welcomewidget.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -430,6 +454,9 @@ help:
 	@echo ... shujuku_autogen/mocs_compilation.obj
 	@echo ... shujuku_autogen/mocs_compilation.i
 	@echo ... shujuku_autogen/mocs_compilation.s
+	@echo ... welcomewidget.obj
+	@echo ... welcomewidget.i
+	@echo ... welcomewidget.s
 .PHONY : help
 
 

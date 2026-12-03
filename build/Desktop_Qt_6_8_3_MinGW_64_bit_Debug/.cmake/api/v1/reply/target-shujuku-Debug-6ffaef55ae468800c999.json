@@ -34,16 +34,16 @@
 			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsTargets.cmake",
 			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsConfig.cmake",
 			"build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
-			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake",
-			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
+			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
+			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
 			"D:/a/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
 			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
 			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Widgets/Qt6WidgetsDependencies.cmake",
+			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake",
+			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
 			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets.cmake",
 			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake",
 			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake",
-			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
-			"D:/a/6.8.3/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
 			"build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/.qtcreator/cmake-helper/qtcreator-project.cmake"
 		],
 		"nodes" : 
@@ -54,7 +54,7 @@
 			{
 				"command" : 3,
 				"file" : 1,
-				"line" : 23,
+				"line" : 24,
 				"parent" : 0
 			},
 			{
@@ -78,19 +78,19 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 71,
+				"line" : 79,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 54,
+				"line" : 59,
 				"parent" : 0
 			},
 			{
 				"command" : 8,
 				"file" : 1,
-				"line" : 13,
+				"line" : 14,
 				"parent" : 0
 			},
 			{
@@ -120,12 +120,6 @@
 				"parent" : 11
 			},
 			{
-				"command" : 5,
-				"file" : 0,
-				"line" : 647,
-				"parent" : 2
-			},
-			{
 				"command" : 7,
 				"file" : 3,
 				"line" : 43,
@@ -133,149 +127,155 @@
 			},
 			{
 				"file" : 9,
-				"parent" : 14
+				"parent" : 13
 			},
 			{
 				"command" : 10,
 				"file" : 9,
 				"line" : 45,
-				"parent" : 15
+				"parent" : 14
 			},
 			{
 				"command" : 9,
 				"file" : 8,
 				"line" : 145,
-				"parent" : 16
+				"parent" : 15
 			},
 			{
 				"command" : 8,
 				"file" : 7,
 				"line" : 76,
-				"parent" : 17
+				"parent" : 16
 			},
 			{
 				"command" : 8,
 				"file" : 4,
 				"line" : 254,
-				"parent" : 18
+				"parent" : 17
 			},
 			{
 				"file" : 6,
-				"parent" : 19
+				"parent" : 18
 			},
 			{
 				"command" : 7,
 				"file" : 6,
-				"line" : 57,
-				"parent" : 20
+				"line" : 55,
+				"parent" : 19
 			},
 			{
 				"file" : 5,
-				"parent" : 21
+				"parent" : 20
 			},
 			{
 				"command" : 6,
 				"file" : 5,
 				"line" : 61,
-				"parent" : 22
+				"parent" : 21
 			},
 			{
-				"command" : 7,
-				"file" : 6,
-				"line" : 45,
-				"parent" : 20
-			},
-			{
-				"file" : 12,
-				"parent" : 24
-			},
-			{
-				"command" : 10,
-				"file" : 12,
-				"line" : 46,
-				"parent" : 25
+				"command" : 5,
+				"file" : 0,
+				"line" : 647,
+				"parent" : 2
 			},
 			{
 				"command" : 9,
 				"file" : 8,
 				"line" : 145,
-				"parent" : 26
+				"parent" : 15
 			},
 			{
 				"command" : 8,
 				"file" : 7,
 				"line" : 76,
-				"parent" : 27
+				"parent" : 24
 			},
 			{
 				"command" : 8,
 				"file" : 4,
 				"line" : 254,
-				"parent" : 28
+				"parent" : 25
 			},
 			{
 				"file" : 11,
+				"parent" : 26
+			},
+			{
+				"command" : 7,
+				"file" : 11,
+				"line" : 57,
+				"parent" : 27
+			},
+			{
+				"file" : 10,
+				"parent" : 28
+			},
+			{
+				"command" : 6,
+				"file" : 10,
+				"line" : 61,
 				"parent" : 29
 			},
 			{
 				"command" : 7,
 				"file" : 11,
-				"line" : 55,
-				"parent" : 30
+				"line" : 45,
+				"parent" : 27
 			},
 			{
-				"file" : 10,
+				"file" : 14,
 				"parent" : 31
 			},
 			{
-				"command" : 6,
-				"file" : 10,
-				"line" : 61,
-				"parent" : 32
-			},
-			{
-				"command" : 6,
-				"file" : 10,
-				"line" : 83,
+				"command" : 10,
+				"file" : 14,
+				"line" : 46,
 				"parent" : 32
 			},
 			{
 				"command" : 9,
 				"file" : 8,
 				"line" : 145,
-				"parent" : 16
+				"parent" : 33
 			},
 			{
 				"command" : 8,
 				"file" : 7,
 				"line" : 76,
-				"parent" : 35
+				"parent" : 34
 			},
 			{
 				"command" : 8,
 				"file" : 4,
 				"line" : 254,
-				"parent" : 36
-			},
-			{
-				"file" : 14,
-				"parent" : 37
-			},
-			{
-				"command" : 7,
-				"file" : 14,
-				"line" : 55,
-				"parent" : 38
+				"parent" : 35
 			},
 			{
 				"file" : 13,
+				"parent" : 36
+			},
+			{
+				"command" : 7,
+				"file" : 13,
+				"line" : 55,
+				"parent" : 37
+			},
+			{
+				"file" : 12,
+				"parent" : 38
+			},
+			{
+				"command" : 6,
+				"file" : 12,
+				"line" : 61,
 				"parent" : 39
 			},
 			{
 				"command" : 6,
-				"file" : 13,
-				"line" : 61,
-				"parent" : 40
+				"file" : 12,
+				"line" : 83,
+				"parent" : 39
 			},
 			{
 				"command" : 12,
@@ -307,11 +307,11 @@
 			"defines" : 
 			[
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "MINGW_HAS_SECURE_API=1"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "QT_CORE_LIB"
 				},
 				{
@@ -319,7 +319,7 @@
 					"define" : "QT_GUI_LIB"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "QT_NEEDS_QMAIN"
 				},
 				{
@@ -328,30 +328,34 @@
 				},
 				{
 					"backtrace" : 6,
+					"define" : "QT_SQL_LIB"
+				},
+				{
+					"backtrace" : 6,
 					"define" : "QT_WIDGETS_LIB"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "UNICODE"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "WIN32"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "WIN64"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "_ENABLE_EXTENDED_ALIGNED_STORAGE"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "_UNICODE"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"define" : "_WIN64"
 				}
 			],
@@ -362,17 +366,17 @@
 					"path" : "D:/a/shujuku/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/shujuku_autogen/include"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"isSystem" : true,
 					"path" : "D:/a/6.8.3/mingw_64/include/QtCore"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"isSystem" : true,
 					"path" : "D:/a/6.8.3/mingw_64/include"
 				},
 				{
-					"backtrace" : 13,
+					"backtrace" : 23,
 					"isSystem" : true,
 					"path" : "D:/a/6.8.3/mingw_64/mkspecs/win32-g++"
 				},
@@ -385,6 +389,11 @@
 					"backtrace" : 6,
 					"isSystem" : true,
 					"path" : "D:/a/6.8.3/mingw_64/include/QtGui"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "D:/a/6.8.3/mingw_64/include/QtSql"
 				}
 			],
 			"language" : "CXX",
@@ -392,8 +401,8 @@
 			{
 				"backtraces" : 
 				[
-					13,
-					13
+					23,
+					23
 				],
 				"standard" : "17"
 			},
@@ -405,7 +414,9 @@
 				6,
 				8,
 				10,
-				12
+				12,
+				14,
+				16
 			]
 		}
 	],
@@ -452,58 +463,63 @@
 				"role" : "libraries"
 			},
 			{
+				"backtrace" : 6,
+				"fragment" : "D:\\a\\6.8.3\\mingw_64\\lib\\libQt6Sql.a",
+				"role" : "libraries"
+			},
+			{
 				"backtrace" : 12,
 				"fragment" : "D:\\a\\6.8.3\\mingw_64\\lib\\libQt6Gui.a",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 13,
-				"fragment" : "D:\\a\\6.8.3\\mingw_64\\lib\\libQt6Core.a",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 23,
-				"fragment" : "-lmpr",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 23,
-				"fragment" : "-luserenv",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 33,
-				"fragment" : "-lmingw32",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 33,
-				"fragment" : "D:\\a\\6.8.3\\mingw_64\\lib\\libQt6EntryPoint.a",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 34,
-				"fragment" : "-lshell32",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 41,
+				"backtrace" : 22,
 				"fragment" : "-ld3d11",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 41,
+				"backtrace" : 22,
 				"fragment" : "-ldxgi",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 41,
+				"backtrace" : 22,
 				"fragment" : "-ldxguid",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 41,
+				"backtrace" : 22,
 				"fragment" : "-ld3d12",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 23,
+				"fragment" : "D:\\a\\6.8.3\\mingw_64\\lib\\libQt6Core.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 30,
+				"fragment" : "-lmpr",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 30,
+				"fragment" : "-luserenv",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 40,
+				"fragment" : "-lmingw32",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 40,
+				"fragment" : "D:\\a\\6.8.3\\mingw_64\\lib\\libQt6EntryPoint.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 41,
+				"fragment" : "-lshell32",
 				"role" : "libraries"
 			},
 			{
@@ -532,7 +548,9 @@
 				6,
 				8,
 				10,
-				12
+				12,
+				14,
+				16
 			]
 		},
 		{
@@ -545,7 +563,8 @@
 				9,
 				11,
 				13,
-				14
+				15,
+				17
 			]
 		},
 		{
@@ -559,14 +578,14 @@
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				15
+				18
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				16
+				19
 			]
 		}
 	],
@@ -649,6 +668,23 @@
 			"backtrace" : 4,
 			"path" : "patientwidget.h",
 			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "patientwidget.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 4,
+			"path" : "welcomewidget.h",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 4,
+			"compileGroupIndex" : 0,
+			"path" : "welcomewidget.cpp",
+			"sourceGroupIndex" : 0
 		},
 		{
 			"backtrace" : 0,

@@ -1,0 +1,4 @@
+#ifndef WELCOMEWIDGET_H
+#define WELCOMEWIDGET_H
+
+#endif // WELCOMEWIDGET_H
