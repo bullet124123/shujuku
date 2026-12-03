@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-8659098cab86eefcaaa3.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "shujuku",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "shujuku::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shujuku-Debug-1783436fd8dca6e57c3e.json",
+					"name" : "shujuku",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shujuku_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shujuku_autogen-Debug-dcbe9730137e32fd6b94.json",
+					"name" : "shujuku_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "shujuku_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-shujuku_autogen_timestamp_deps-Debug-c013aab6feb4f006a4ba.json",
+					"name" : "shujuku_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/a/shujuku/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug",
+		"source" : "D:/a/shujuku"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

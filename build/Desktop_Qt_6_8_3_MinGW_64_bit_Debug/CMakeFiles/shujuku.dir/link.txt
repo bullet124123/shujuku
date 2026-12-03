@@ -1,0 +1,3 @@
+D:\a\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\shujuku.dir/objects.a
+D:\a\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\shujuku.dir/objects.a @CMakeFiles\shujuku.dir\objects1.rsp
+D:\a\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\shujuku.dir/objects.a -Wl,--no-whole-archive -o shujuku.exe -Wl,--out-implib,libshujuku.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\shujuku.dir\linkLibs.rsp
