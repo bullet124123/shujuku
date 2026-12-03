@@ -1,6 +1,8 @@
 #include "pateditdialog.h"
 #include <QFormLayout>
 #include <QVBoxLayout>
+#include <QHBoxLayout>
+#include <QPushButton>
 #include <QMessageBox>
 #include <QDateTime>
 
@@ -53,6 +55,7 @@ PatEditDialog::PatEditDialog(QWidget *parent)
 
 void PatEditDialog::setRecord(const QSqlRecord &rec)
 {
+    m_rec = rec;
     m_editId->setText(rec.value("ID").toString());
     m_editName->setText(rec.value("NAME").toString());
     m_editIdCard->setText(rec.value("ID_CARD").toString());
@@ -65,15 +68,14 @@ void PatEditDialog::setRecord(const QSqlRecord &rec)
 
 QSqlRecord PatEditDialog::getRecord()
 {
-    QSqlRecord r;
-    r.setValue("ID",m_editId->text());
-    r.setValue("NAME",m_editName->text());
-    r.setValue("ID_CARD",m_editIdCard->text());
-    r.setValue("SEX",m_cmbSex->currentIndex());
-    r.setValue("DOB",m_dateBirth->date().toString("yyyy/M/d"));
-    r.setValue("HEIGHT",m_spinHeight->value());
-    r.setValue("WEIGHT",m_spinWeight->value());
-    r.setValue("MOBILEPHONE",m_editPhone->text());
-    r.setValue("CREATEDTIMESTAMP",QDateTime::currentDateTime().toString("yyyy‑MM‑dd HH:mm:ss"));
-    return r;
+    m_rec.setValue("ID",m_editId->text());
+    m_rec.setValue("NAME",m_editName->text());
+    m_rec.setValue("ID_CARD",m_editIdCard->text());
+    m_rec.setValue("SEX",m_cmbSex->currentIndex());
+    m_rec.setValue("DOB",m_dateBirth->date().toString("yyyy/M/d"));
+    m_rec.setValue("HEIGHT",m_spinHeight->value());
+    m_rec.setValue("WEIGHT",m_spinWeight->value());
+    m_rec.setValue("MOBILEPHONE",m_editPhone->text());
+    m_rec.setValue("CREATEDTIMESTAMP",QDateTime::currentDateTime().toString("yyyy-MM-dd HH:mm:ss"));
+    return m_rec;
 }

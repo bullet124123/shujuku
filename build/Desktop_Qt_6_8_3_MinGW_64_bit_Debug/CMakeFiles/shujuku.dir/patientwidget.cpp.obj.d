@@ -412,8 +412,8 @@ CMakeFiles/shujuku.dir/patientwidget.cpp.obj: \
  D:\a\shujuku\pateditdialog.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QDialog \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qdialog.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/QDoubleSpinBox \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qspinbox.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/QSqlRecord \
+ D:/a/6.8.3/mingw_64/include/QtSql/qsqlrecord.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QComboBox \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qcombobox.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QDateEdit \
@@ -421,8 +421,8 @@ CMakeFiles/shujuku.dir/patientwidget.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtCore/qtimezone.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qdatetime.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcalendar.h \
- D:/a/6.8.3/mingw_64/include/QtSql/QSqlRecord \
- D:/a/6.8.3/mingw_64/include/QtSql/qsqlrecord.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QDoubleSpinBox \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qspinbox.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QHBoxLayout \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qboxlayout.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qlayout.h \
@@ -434,8 +434,6 @@ CMakeFiles/shujuku.dir/patientwidget.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qdialog.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
- D:/a/6.8.3/mingw_64/include/QtSql/QSqlQuery \
- D:/a/6.8.3/mingw_64/include/QtSql/qsqlquery.h \
  D:/a/6.8.3/mingw_64/include/QtCore/QRandomGenerator \
  D:/a/6.8.3/mingw_64/include/QtCore/qrandom.h \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/random \
@@ -448,4 +446,14 @@ CMakeFiles/shujuku.dir/patientwidget.cpp.obj: \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/mwaitintrin.h \
  D:/a/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/random.tcc \
  D:/a/6.8.3/mingw_64/include/QtSql/QSqlError \
- D:/a/6.8.3/mingw_64/include/QtSql/qsqlerror.h
+ D:/a/6.8.3/mingw_64/include/QtSql/qsqlerror.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QStyledItemDelegate \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qstyleditemdelegate.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/QLocale \
+ D:/a/6.8.3/mingw_64/include/QtCore/qlocale.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QAbstractItemView \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractitemview.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/QItemSelectionModel \
+ D:/a/6.8.3/mingw_64/include/QtCore/qitemselectionmodel.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/QDebug \
+ D:/a/6.8.3/mingw_64/include/QtCore/qdebug.h

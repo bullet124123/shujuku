@@ -169,8 +169,6 @@ D:/a/shujuku/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/shujuku_autogen/EWIEGA46W
   D:/a/6.8.3/mingw_64/include/QtWidgets/QDialog \
   D:/a/6.8.3/mingw_64/include/QtWidgets/QDoubleSpinBox \
   D:/a/6.8.3/mingw_64/include/QtWidgets/QLineEdit \
-  D:/a/6.8.3/mingw_64/include/QtWidgets/QPushButton \
-  D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractbutton.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractslider.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
@@ -179,7 +177,6 @@ D:/a/shujuku/build/Desktop_Qt_6_8_3_MinGW_64_bit_Debug/shujuku_autogen/EWIEGA46W
   D:/a/6.8.3/mingw_64/include/QtWidgets/qdialog.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qframe.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qlineedit.h \
-  D:/a/6.8.3/mingw_64/include/QtWidgets/qpushbutton.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qrubberband.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qsizepolicy.h \
   D:/a/6.8.3/mingw_64/include/QtWidgets/qslider.h \

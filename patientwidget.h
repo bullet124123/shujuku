@@ -7,6 +7,8 @@
 #include <QLineEdit>
 #include <QSqlTableModel>
 
+
+
 class PatientWidget : public QWidget
 {
     Q_OBJECT
@@ -22,6 +24,7 @@ private slots:
     void slotEdit();
     void slotDel();
     void slotSearch();
+
 
 private:
     QLineEdit* m_editSearch;

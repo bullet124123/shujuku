@@ -400,16 +400,19 @@ CMakeFiles/shujuku.dir/shujuku_autogen/mocs_compilation.cpp.obj: \
  D:/a/shujuku/pateditdialog.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QDialog \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qdialog.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/QDoubleSpinBox \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qspinbox.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
- D:/a/6.8.3/mingw_64/include/QtGui/qvalidator.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qregularexpression.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qlocale.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/QSqlRecord \
+ D:/a/6.8.3/mingw_64/include/QtSql/qsqlrecord.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/qtsqlglobal.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/qtsql-config.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/qtsqlexports.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QComboBox \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qcombobox.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qstyleoption.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qlocale.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qvalidator.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qregularexpression.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qslider.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractslider.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qstyle.h \
@@ -421,11 +424,8 @@ CMakeFiles/shujuku.dir/shujuku_autogen/mocs_compilation.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtCore/qtimezone.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qdatetime.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcalendar.h \
- D:/a/6.8.3/mingw_64/include/QtSql/QSqlRecord \
- D:/a/6.8.3/mingw_64/include/QtSql/qsqlrecord.h \
- D:/a/6.8.3/mingw_64/include/QtSql/qtsqlglobal.h \
- D:/a/6.8.3/mingw_64/include/QtSql/qtsql-config.h \
- D:/a/6.8.3/mingw_64/include/QtSql/qtsqlexports.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QDoubleSpinBox \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qspinbox.h \
  D:\a\shujuku\build\Desktop_Qt_6_8_3_MinGW_64_bit_Debug\shujuku_autogen\EWIEGA46WW/moc_patientwidget.cpp \
  D:/a/shujuku/patientwidget.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QTableView \

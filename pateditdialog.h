@@ -2,22 +2,22 @@
 #define PATEDITDIALOG_H
 
 #include <QDialog>
+#include <QSqlRecord>
 #include <QLineEdit>
-#include <QDoubleSpinBox>
 #include <QComboBox>
 #include <QDateEdit>
-#include <QPushButton>
-#include <QSqlRecord>
+#include <QDoubleSpinBox>
 
 class PatEditDialog : public QDialog
 {
     Q_OBJECT
 public:
     explicit PatEditDialog(QWidget *parent = nullptr);
-    void setRecord(const QSqlRecord& rec); //传入记录，编辑模式
-    QSqlRecord getRecord(); //获取填写完成的数据
+    void setRecord(const QSqlRecord &rec);
+    QSqlRecord getRecord();
 
 private:
+    QSqlRecord m_rec;
     QLineEdit* m_editId;
     QLineEdit* m_editName;
     QLineEdit* m_editIdCard;
@@ -29,4 +29,3 @@ private:
 };
 
 #endif // PATEDITDIALOG_H
-

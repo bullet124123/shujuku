@@ -371,6 +371,11 @@ CMakeFiles/shujuku.dir/pateditdialog.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qcursor.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qbitmap.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/QSqlRecord \
+ D:/a/6.8.3/mingw_64/include/QtSql/qsqlrecord.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/qtsqlglobal.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/qtsql-config.h \
+ D:/a/6.8.3/mingw_64/include/QtSql/qtsqlexports.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QLineEdit \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qlineedit.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qframe.h \
@@ -380,16 +385,14 @@ CMakeFiles/shujuku.dir/pateditdialog.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtGui/qtextformat.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qpen.h \
  D:/a/6.8.3/mingw_64/include/QtGui/qtextoption.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/QDoubleSpinBox \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qspinbox.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
- D:/a/6.8.3/mingw_64/include/QtGui/qvalidator.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qregularexpression.h \
- D:/a/6.8.3/mingw_64/include/QtCore/qlocale.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QComboBox \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qcombobox.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qstyleoption.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qlocale.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractspinbox.h \
+ D:/a/6.8.3/mingw_64/include/QtGui/qvalidator.h \
+ D:/a/6.8.3/mingw_64/include/QtCore/qregularexpression.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qslider.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractslider.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qstyle.h \
@@ -402,14 +405,8 @@ CMakeFiles/shujuku.dir/pateditdialog.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtCore/qtimezone.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qdatetime.h \
  D:/a/6.8.3/mingw_64/include/QtCore/qcalendar.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/QPushButton \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qpushbutton.h \
- D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractbutton.h \
- D:/a/6.8.3/mingw_64/include/QtSql/QSqlRecord \
- D:/a/6.8.3/mingw_64/include/QtSql/qsqlrecord.h \
- D:/a/6.8.3/mingw_64/include/QtSql/qtsqlglobal.h \
- D:/a/6.8.3/mingw_64/include/QtSql/qtsql-config.h \
- D:/a/6.8.3/mingw_64/include/QtSql/qtsqlexports.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QDoubleSpinBox \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qspinbox.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QFormLayout \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qformlayout.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QLayout \
@@ -420,6 +417,10 @@ CMakeFiles/shujuku.dir/pateditdialog.cpp.obj: \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qgridlayout.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QVBoxLayout \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qboxlayout.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QHBoxLayout \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/QPushButton \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qpushbutton.h \
+ D:/a/6.8.3/mingw_64/include/QtWidgets/qabstractbutton.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/QMessageBox \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/a/6.8.3/mingw_64/include/QtWidgets/qdialog.h \
