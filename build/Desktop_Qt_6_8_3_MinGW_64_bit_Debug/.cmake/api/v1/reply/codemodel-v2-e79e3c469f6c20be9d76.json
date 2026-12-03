@@ -7,7 +7,7 @@
 				{
 					"build" : ".",
 					"hasInstallRule" : true,
-					"jsonFile" : "directory-.-Debug-166767b76511c52f2d78.json",
+					"jsonFile" : "directory-.-Debug-97f0c5a2deff83edc75d.json",
 					"minimumCMakeVersion" : 
 					{
 						"string" : "3.16"
@@ -44,7 +44,7 @@
 				{
 					"directoryIndex" : 0,
 					"id" : "shujuku::@6890427a1f51a3e7e1df",
-					"jsonFile" : "target-shujuku-Debug-6ffaef55ae468800c999.json",
+					"jsonFile" : "target-shujuku-Debug-eb6badfc7b3268f94153.json",
 					"name" : "shujuku",
 					"projectIndex" : 0
 				},
